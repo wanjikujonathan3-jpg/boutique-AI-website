@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>SOLÉA — Premium Shoe Boutique | Artisanal Luxury Footwear</title>
+  <meta name="description" content="Discover SOLÉA, a luxury footwear boutique featuring hand-crafted, premium shoes made in Italy. Step into elegance with our exclusive, gold-standard leather collections.">
+  <meta name="keywords" content="luxury shoes, premium boutique, handmade shoes, Italian leather, designer footwear, bespoke shoes">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/hero-shoe.png">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Particle Background -->
+  <div class="particle-bg" id="particle-bg"></div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <i class="toast-icon" data-lucide="check-circle-2"></i>
+    <span class="toast-text">Success! Welcome to SOLÉA.</span>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" id="nav-logo">SOLÉA<span>.</span></a>
+      
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="collection.html" class="nav-link">Collection</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="location.html" class="nav-link">Boutiques</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <a href="collection.html" class="btn-icon" aria-label="Shopping Bag" style="position: relative;">
+          <i data-lucide="shopping-bag" style="width: 18px; height: 18px;"></i>
+          <span id="cart-badge" style="position: absolute; top: -5px; right: -5px; background: var(--color-gold); color: var(--color-bg-primary); font-size: 0.65rem; font-weight: 700; width: 18px; height: 18px; display: none; align-items: center; justify-content: center; border-radius: 50%;">0</span>
+        </a>
+        
+        <div class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-bg">
+      <img src="images/hero-shoe.png" alt="Soléa Luxury Footwear Banner">
+    </div>
+    <div class="container">
+      <div class="hero-content fade-in-left visible">
+        <div class="hero-tagline">Exquisite Craftsmanship</div>
+        <h1>Step Into <em>Pure</em> Elegance</h1>
+        <p>Discover our curated collection of artisanal footwear, hand-crafted in Italy using the finest leather and gold-standard detailing. Uncompromising luxury for the discerning individual.</p>
+        <div class="hero-cta">
+          <a href="collection.html" class="btn btn-primary">Explore Collection <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+          <a href="contact.html" class="btn btn-outline">Book Private Fitting</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- Marquee Branding -->
+  <section class="marquee-wrapper">
+    <div class="marquee-track">
+      <div class="marquee-item">ARTISANAL QUALITY <span class="dot"></span></div>
+      <div class="marquee-item">MADE IN ITALY <span class="dot"></span></div>
+      <div class="marquee-item">LIMITED EDITIONS <span class="dot"></span></div>
+      <div class="marquee-item">GOLD-STANDARD LEATHER <span class="dot"></span></div>
+      <div class="marquee-item">PURE LUXURY <span class="dot"></span></div>
+      <!-- Duplicate for infinite scroll loop -->
+      <div class="marquee-item">ARTISANAL QUALITY <span class="dot"></span></div>
+      <div class="marquee-item">MADE IN ITALY <span class="dot"></span></div>
+      <div class="marquee-item">LIMITED EDITIONS <span class="dot"></span></div>
+      <div class="marquee-item">GOLD-STANDARD LEATHER <span class="dot"></span></div>
+      <div class="marquee-item">PURE LUXURY <span class="dot"></span></div>
+    </div>
+  </section>
+
+  <!-- Featured Collection -->
+  <section class="section">
+    <div class="container">
+      <span class="section-label fade-in">Featured Collection</span>
+      <h2 style="margin-bottom: var(--space-3xl);" class="fade-in stagger-delay-1">The Summer Edit</h2>
+      
+      <div class="product-grid">
+        <!-- Product 1 -->
+        <div class="card fade-in stagger-delay-1">
+          <div class="card-image">
+            <img src="images/collection-shoes.png" alt="The Aurelia Derby" id="prod-img-1">
+            <div class="card-overlay">
+              <a href="product.html?id=aurelia-derby" class="btn btn-outline" style="border-color: var(--color-white); color: var(--color-white);">Quick View</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-tag">Bestseller</div>
+            <h3 class="card-title">The Aurelia Derby</h3>
+            <div class="card-price">$490.00</div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="card fade-in stagger-delay-2">
+          <div class="card-image">
+            <!-- Fallback or custom shoe image -->
+            <img src="images/hero-shoe.png" alt="The Calypso Sneaker" id="prod-img-2" style="transform: scale(0.95); object-fit: contain; background: radial-gradient(circle, #222 0%, #111 100%);">
+            <div class="card-overlay">
+              <a href="product.html?id=calypso-sneaker" class="btn btn-outline" style="border-color: var(--color-white); color: var(--color-white);">Quick View</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-tag">New Release</div>
+            <h3 class="card-title">The Calypso Sneaker</h3>
+            <div class="card-price">$380.00</div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="card fade-in stagger-delay-3">
+          <div class="card-image">
+            <img src="images/collection-shoes.png" alt="The Selene Stiletto" id="prod-img-3" style="filter: hue-rotate(90deg);">
+            <div class="card-overlay">
+              <a href="product.html?id=selene-stiletto" class="btn btn-outline" style="border-color: var(--color-white); color: var(--color-white);">Quick View</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-tag">Exclusive</div>
+            <h3 class="card-title">The Selene Stiletto</h3>
+            <div class="card-price">$580.00</div>
+          </div>
+        </div>
+      </div>
+      
+      <div style="text-align: center; margin-top: var(--space-3xl);" class="fade-in">
+        <a href="collection.html" class="btn btn-outline">View Entire Collection <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Showcase / Brand Video Banner replacement -->
+  <section class="section" style="padding: 0;">
+    <div style="position: relative; height: 500px; width: 100%; overflow: hidden;">
+      <img src="images/store-interior.png" alt="Soléa Luxury Boutique Interior" style="width: 100%; height: 100%; object-fit: cover; filter: brightness(0.4);">
+      <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(10,10,10,0.8), transparent, rgba(10,10,10,0.8));"></div>
+      <div class="container" style="position: relative; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; z-index: 10;">
+        <span class="section-label fade-in" style="color: var(--color-gold-light);">The Experience</span>
+        <h2 style="margin-bottom: var(--space-lg); max-width: 600px;" class="fade-in stagger-delay-1">A Sanctuary of Style and Serenity</h2>
+        <p style="margin-bottom: var(--space-xl); max-width: 500px;" class="fade-in stagger-delay-2">Every visit to Soléa is tailored to your unique preferences. Step inside our atelier for a private sizing consultation, complete with champagne and a dedicated styling advisor.</p>
+        <a href="location.html" class="btn btn-primary fade-in stagger-delay-3">Find a Boutique <i data-lucide="map-pin" style="width: 16px; height: 16px;"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Grid -->
+  <section class="section">
+    <div class="container">
+      <span class="section-label fade-in">The Soléa Standard</span>
+      <h2 style="margin-bottom: var(--space-3xl);" class="fade-in stagger-delay-1">Uncompromising Craft</h2>
+      
+      <div class="feature-grid">
+        <div class="feature-card fade-in stagger-delay-1">
+          <div class="feature-icon"><i data-lucide="pocket-knife"></i></div>
+          <h4>Artisanal Craft</h4>
+          <p>Every pair is individually hand-stitched by multi-generational master cobblers in Florence, Italy, ensuring unparalleled durability and fit.</p>
+        </div>
+        
+        <div class="feature-card fade-in stagger-delay-2">
+          <div class="feature-icon"><i data-lucide="sparkles"></i></div>
+          <h4>Gold-Standard Leather</h4>
+          <p>We source only top-grade, sustainably certified full-grain calfskin and vegetable-tanned leathers that age beautifully over time.</p>
+        </div>
+        
+        <div class="feature-card fade-in stagger-delay-3">
+          <div class="feature-icon"><i data-lucide="sliders"></i></div>
+          <h4>Private Consultation</h4>
+          <p>Gain access to private styling suites and bespoke fit tailoring to adjust shoe contours perfectly to your feet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section" style="background: rgba(197, 168, 117, 0.02); border-top: 1px solid var(--color-border-subtle); border-bottom: 1px solid var(--color-border-subtle);">
+    <div class="container">
+      <span class="section-label fade-in">Client Reviews</span>
+      <h2 style="margin-bottom: var(--space-3xl);" class="fade-in stagger-delay-1">Echoes of Satisfaction</h2>
+      
+      <div class="feature-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card fade-in stagger-delay-1">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The comfort of the Aurelia Derby is unmatched. It feels tailored, and the gold leather trims draw subtle attention wherever I go."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AH</div>
+            <div>
+              <div class="testimonial-name">Alexander Hayes</div>
+              <div class="testimonial-role">Collector</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card fade-in stagger-delay-2">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Their private boutique experience is unparalleled. Selecting my custom loafers over fine champagne made the purchase unforgettable."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">EC</div>
+            <div>
+              <div class="testimonial-name">Evelyn Chambers</div>
+              <div class="testimonial-role">Fashion Designer</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card fade-in stagger-delay-3">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Sleek, refined, and beautifully made. The craftsmanship in the stitching details is evidence of true Italian mastery."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MR</div>
+            <div>
+              <div class="testimonial-name">Marcus Sterling</div>
+              <div class="testimonial-role">Creative Director</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-section fade-in">
+        <h2>Join The Inner Circle</h2>
+        <p>Subscribe to receive early access to new collections, private sales, and invitations to exclusive boutique events.</p>
+        <form class="newsletter-form" id="newsletter-form" action="#" method="POST">
+          <input type="email" placeholder="Your email address" required id="newsletter-email">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="padding: 0;">SOLÉA<span>.</span></a>
+          <p>Creating luxury Italian footwear that bridges classic heritage and contemporary elegance since 2012.</p>
+        </div>
+        
+        <div class="footer-links">
+          <h4 class="footer-heading">Boutique</h4>
+          <ul>
+            <li><a href="collection.html">All Footwear</a></li>
+            <li><a href="collection.html?filter=men">Men's Collection</a></li>
+            <li><a href="collection.html?filter=women">Women's Collection</a></li>
+            <li><a href="collection.html?filter=exclusives">Exclusives</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 class="footer-heading">Company</h4>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html#heritage">The Craft</a></li>
+            <li><a href="location.html">Locations</a></li>
+            <li><a href="contact.html">Private Fittings</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 class="footer-heading">Customer Care</h4>
+          <ul>
+            <li><a href="contact.html">Get in Touch</a></li>
+            <li><a href="contact.html#shipping">Shipping & Returns</a></li>
+            <li><a href="contact.html#care">Leather Care Guide</a></li>
+            <li><a href="contact.html#faq">FAQs</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 SOLÉA S.p.A. All rights reserved. Designed for timeless beauty.</div>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram" style="width: 16px; height: 16px;"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook" style="width: 16px; height: 16px;"></i></a>
+          <a href="#" aria-label="Pinterest"><i data-lucide="twitter" style="width: 16px; height: 16px;"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lucide Icons Library -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Main Script -->
+  <script src="main.js"></script>
+</body>
+</html>

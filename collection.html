@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>The Collection — SOLÉA | Luxury Artisanal Footwear</title>
+  <meta name="description" content="Browse the curated SOLÉA footwear collection. Luxury Italian leather derbies, loafers, sneakers, boots, and heels, hand-crafted to absolute perfection.">
+  <meta name="keywords" content="luxury shoe collection, designer loafers, Italian leather heels, premium sneakers, men's derby, women's heels">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/hero-shoe.png">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Particle Background -->
+  <div class="particle-bg" id="particle-bg"></div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <i class="toast-icon" data-lucide="check-circle-2"></i>
+    <span class="toast-text">Item added to your shopping bag.</span>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">SOLÉA<span>.</span></a>
+      
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="collection.html" class="nav-link active">Collection</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="location.html" class="nav-link">Boutiques</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <a href="collection.html" class="btn-icon" aria-label="Shopping Bag" style="position: relative;">
+          <i data-lucide="shopping-bag" style="width: 18px; height: 18px;"></i>
+          <span id="cart-badge" style="position: absolute; top: -5px; right: -5px; background: var(--color-gold); color: var(--color-bg-primary); font-size: 0.65rem; font-weight: 700; width: 18px; height: 18px; display: none; align-items: center; justify-content: center; border-radius: 50%;">0</span>
+        </a>
+        
+        <div class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">/</span>
+        <span>Collection</span>
+      </div>
+      <h1 class="fade-in-left visible">The Full Collection</h1>
+      <p class="fade-in-left visible stagger-delay-1">Explore our complete range of premium Italian footwear, ranging from timeless classics to modern statements, meticulously hand-crafted for ultimate comfort.</p>
+    </div>
+  </header>
+
+  <!-- Collection Grid & Filters -->
+  <main class="section" style="padding-top: 0;">
+    <div class="container">
+      
+      <!-- Filters and Sort -->
+      <div class="product-filters fade-in">
+        <button class="filter-btn active" data-filter="all">All Styles</button>
+        <button class="filter-btn" data-filter="men">Men's</button>
+        <button class="filter-btn" data-filter="women">Women's</button>
+        <button class="filter-btn" data-filter="exclusive">Exclusives</button>
+      </div>
+
+      <div class="product-sort fade-in">
+        <div class="product-count" id="product-count">Showing 7 items</div>
+        <select class="sort-select" id="sort-select">
+          <option value="featured">Sort by: Featured</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="name">Name: A to Z</option>
+        </select>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="product-grid" id="collection-grid">
+        <!-- Products will be generated and filtered here dynamically by JS for smooth performance -->
+      </div>
+      
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="padding: 0;">SOLÉA<span>.</span></a>
+          <p>Creating luxury Italian footwear that bridges classic heritage and contemporary elegance since 2012.</p>
+        </div>
+        
+        <div class="footer-links">
+          <h4 class="footer-heading">Boutique</h4>
+          <ul>
+            <li><a href="collection.html">All Footwear</a></li>
+            <li><a href="collection.html?filter=men">Men's Collection</a></li>
+            <li><a href="collection.html?filter=women">Women's Collection</a></li>
+            <li><a href="collection.html?filter=exclusives">Exclusives</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 class="footer-heading">Company</h4>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html#heritage">The Craft</a></li>
+            <li><a href="location.html">Locations</a></li>
+            <li><a href="contact.html">Private Fittings</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 class="footer-heading">Customer Care</h4>
+          <ul>
+            <li><a href="contact.html">Get in Touch</a></li>
+            <li><a href="contact.html#shipping">Shipping & Returns</a></li>
+            <li><a href="contact.html#care">Leather Care Guide</a></li>
+            <li><a href="contact.html#faq">FAQs</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 SOLÉA S.p.A. All rights reserved. Designed for timeless beauty.</div>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram" style="width: 16px; height: 16px;"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook" style="width: 16px; height: 16px;"></i></a>
+          <a href="#" aria-label="Pinterest"><i data-lucide="twitter" style="width: 16px; height: 16px;"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lucide Icons Library -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Main Script -->
+  <script src="main.js"></script>
+</body>
+</html>

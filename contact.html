@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Contact Us — SOLÉA | Private Sizing & Concierge</title>
+  <meta name="description" content="Get in touch with the team at SOLÉA. Request customer support, inquire about leather care, or book a private fitting in our showroom.">
+  <meta name="keywords" content="contact shoe boutique, private fitting request, luxury customer service, leather repair service">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/hero-shoe.png">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Particle Background -->
+  <div class="particle-bg" id="particle-bg"></div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <i class="toast-icon" data-lucide="check-circle-2"></i>
+    <span class="toast-text">Thank you! Your message has been sent.</span>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">SOLÉA<span>.</span></a>
+      
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="collection.html" class="nav-link">Collection</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="location.html" class="nav-link">Boutiques</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <a href="collection.html" class="btn-icon" aria-label="Shopping Bag" style="position: relative;">
+          <i data-lucide="shopping-bag" style="width: 18px; height: 18px;"></i>
+          <span id="cart-badge" style="position: absolute; top: -5px; right: -5px; background: var(--color-gold); color: var(--color-bg-primary); font-size: 0.65rem; font-weight: 700; width: 18px; height: 18px; display: none; align-items: center; justify-content: center; border-radius: 50%;">0</span>
+        </a>
+        
+        <div class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">/</span>
+        <span>Contact</span>
+      </div>
+      <h1 class="fade-in-left visible">At Your Service</h1>
+      <p class="fade-in-left visible stagger-delay-1">Whether you need sizing advice, leather maintenance help, or details about custom builds, our dedicated team is here to assist you.</p>
+    </div>
+  </header>
+
+  <!-- Contact Grid -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      
+      <div class="contact-grid">
+        <!-- Contact Information Cards -->
+        <div class="fade-in-left visible">
+          <span class="section-label">Get in Touch</span>
+          <h2 style="margin-bottom: var(--space-2xl);">Reach Our Concierge</h2>
+          
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i data-lucide="mail" style="color: var(--color-gold);"></i></div>
+            <div>
+              <h4>General Inquiries</h4>
+              <p>concierge@solea-boutique.com</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i data-lucide="sliders" style="color: var(--color-gold);"></i></div>
+            <div>
+              <h4>Private Fitting & Custom Orders</h4>
+              <p>privatefittings@solea-boutique.com</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i data-lucide="phone-call" style="color: var(--color-gold);"></i></div>
+            <div>
+              <h4>VIP Telephone Styling</h4>
+              <p>+1 (800) 555-SOLEA (Mon-Fri 9am-6pm EST)</p>
+            </div>
+          </div>
+          
+          <div style="margin-top: var(--space-3xl); padding: var(--space-xl); border: 1px dashed var(--color-border); border-radius: var(--radius-lg);">
+            <h4 style="font-family: var(--font-display); font-size: 1.25rem; color: var(--color-gold); margin-bottom: var(--space-sm);">Private Fitting Note</h4>
+            <p style="font-size: 0.9rem; color: var(--color-text-secondary);">Fittings are by appointment only. Please specify your preferred atelier (Milano or Manhattan) and two desired dates in your message. We will reply within 4 hours to confirm.</p>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="fade-in-right visible stagger-delay-1">
+          <span class="section-label">Send Message</span>
+          <h2 style="margin-bottom: var(--space-2xl);">Inquiry Form</h2>
+          
+          <form class="contact-form" id="contact-form" action="#" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name" placeholder="E.g., Alexander Hayes" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" placeholder="E.g., alex@domain.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">Inquiry Subject</label>
+              <select id="contact-subject" required>
+                <option value="" disabled selected>Select an option</option>
+                <option value="fitting">Request a Private Fitting</option>
+                <option value="support">Order Status Support</option>
+                <option value="custom">Bespoke / Custom Leather Options</option>
+                <option value="feedback">Corporate / General Feedback</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" placeholder="Please write details about your request, shoe model interests, sizing, or date preferences..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="margin-top: var(--space-md);">Send Inquiry <i data-lucide="send" style="width: 14px; height: 14px;"></i></button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ Section (Additional value to enrich page visual weight) -->
+  <section class="section" style="background: rgba(197, 168, 117, 0.02); border-top: 1px solid var(--color-border-subtle);">
+    <div class="container" id="faq">
+      <div style="text-align: center; margin-bottom: var(--space-3xl);">
+        <span class="section-label fade-in" style="justify-content: center;">Frequent Questions</span>
+        <h2 class="fade-in stagger-delay-1">Concierge FAQ</h2>
+      </div>
+
+      <div class="values-grid">
+        <div class="value-card fade-in stagger-delay-1" style="text-align: left; background: var(--color-bg-card);">
+          <h4 style="margin-bottom: var(--space-sm); color: var(--color-gold);">How does shipping work?</h4>
+          <p style="font-size: 0.85rem; color: var(--color-text-secondary);">We offer complimentary worldwide shipping via DHL Express. Deliveries within Europe take 2-4 days; North America takes 3-5 days. Every shipment is fully insured.</p>
+        </div>
+
+        <div class="value-card fade-in stagger-delay-2" style="text-align: left; background: var(--color-bg-card);">
+          <h4 style="margin-bottom: var(--space-sm); color: var(--color-gold);">Can I exchange sizes?</h4>
+          <p style="font-size: 0.85rem; color: var(--color-text-secondary);">Yes, we provide pre-paid return shipping labels. You can exchange sizes within 30 days of receipt, provided the shoes are unworn and have original packaging.</p>
+        </div>
+
+        <div class="value-card fade-in stagger-delay-3" style="text-align: left; background: var(--color-bg-card);">
+          <h4 style="margin-bottom: var(--space-sm); color: var(--color-gold);">Do you make bespoke items?</h4>
+          <p style="font-size: 0.85rem; color: var(--color-text-secondary);">Yes, our bespoke program allows customized leather finishes, stitching thread adjustments, and personalized gold stamp engraving inside the heel padding.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="padding: 0;">SOLÉA<span>.</span></a>
+          <p>Creating luxury Italian footwear that bridges classic heritage and contemporary elegance since 2012.</p>
+        </div>
+        
+        <div class="footer-links">
+          <h4 class="footer-heading">Boutique</h4>
+          <ul>
+            <li><a href="collection.html">All Footwear</a></li>
+            <li><a href="collection.html?filter=men">Men's Collection</a></li>
+            <li><a href="collection.html?filter=women">Women's Collection</a></li>
+            <li><a href="collection.html?filter=exclusives">Exclusives</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 class="footer-heading">Company</h4>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html#heritage">The Craft</a></li>
+            <li><a href="location.html">Locations</a></li>
+            <li><a href="contact.html">Private Fittings</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 class="footer-heading">Customer Care</h4>
+          <ul>
+            <li><a href="contact.html">Get in Touch</a></li>
+            <li><a href="contact.html#shipping">Shipping & Returns</a></li>
+            <li><a href="contact.html#care">Leather Care Guide</a></li>
+            <li><a href="contact.html#faq">FAQs</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 SOLÉA S.p.A. All rights reserved. Designed for timeless beauty.</div>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram" style="width: 16px; height: 16px;"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook" style="width: 16px; height: 16px;"></i></a>
+          <a href="#" aria-label="Pinterest"><i data-lucide="twitter" style="width: 16px; height: 16px;"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lucide Icons Library -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Main Script -->
+  <script src="main.js"></script>
+</body>
+</html>

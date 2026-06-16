@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Our Story — SOLÉA | Luxury Italian Craftsmanship</title>
+  <meta name="description" content="Discover the history, heritage, and values of SOLÉA. Learn about our commitment to traditional hand-crafted Italian shoemaking and sustainable luxury.">
+  <meta name="keywords" content="about footwear boutique, handcrafted Italian shoes, master cobblers, sustainable leather boutique">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/hero-shoe.png">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Particle Background -->
+  <div class="particle-bg" id="particle-bg"></div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <i class="toast-icon" data-lucide="check-circle-2"></i>
+    <span class="toast-text">Subscription active.</span>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">SOLÉA<span>.</span></a>
+      
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="collection.html" class="nav-link">Collection</a>
+        <a href="about.html" class="nav-link active">Our Story</a>
+        <a href="location.html" class="nav-link">Boutiques</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <a href="collection.html" class="btn-icon" aria-label="Shopping Bag" style="position: relative;">
+          <i data-lucide="shopping-bag" style="width: 18px; height: 18px;"></i>
+          <span id="cart-badge" style="position: absolute; top: -5px; right: -5px; background: var(--color-gold); color: var(--color-bg-primary); font-size: 0.65rem; font-weight: 700; width: 18px; height: 18px; display: none; align-items: center; justify-content: center; border-radius: 50%;">0</span>
+        </a>
+        
+        <div class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">/</span>
+        <span>Our Story</span>
+      </div>
+      <h1 class="fade-in-left visible">The Heritage of Soléa</h1>
+      <p class="fade-in-left visible stagger-delay-1">A decade-long journey dedicated to preserving the ancient art of Italian shoemaking, while writing a new chapter in contemporary luxury.</p>
+    </div>
+  </header>
+
+  <!-- About Story Section -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="about-story">
+        <div class="fade-in-left visible">
+          <span class="section-label">Our Journey</span>
+          <h2 style="margin-bottom: var(--space-lg);">Born in Florence, Perfected for You</h2>
+          <p style="margin-bottom: var(--space-md);">Founded in 2012 by master artisan Francesco Soléa, our boutique began as a small, private workshop tucked away in the historic streets of Florence, Italy. Francesco believed that footwear should not just be worn, but experienced—constructed as functional art that honors the natural anatomy of the foot.</p>
+          <p style="margin-bottom: var(--space-md);">Today, Soléa maintains that same uncompromising dedication. We work exclusively with a select group of family-run tanneries and multi-generational cobblers who hand-cut, hand-sew, and hand-burnish each design, creating shoes that carry their own history and soul.</p>
+          
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Italian Made</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">14k+</div>
+              <div class="stat-label">Clients Served</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">48hrs</div>
+              <div class="stat-label">Per Pair Build</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-image fade-in-right visible stagger-delay-1">
+          <img src="images/store-interior.png" alt="Soléa Workshop and Boutique Interior">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values Section -->
+  <section class="section" style="background: rgba(197, 168, 117, 0.02); border-top: 1px solid var(--color-border-subtle); border-bottom: 1px solid var(--color-border-subtle);">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: var(--space-3xl);">
+        <span class="section-label fade-in" style="justify-content: center;">Our Philosophy</span>
+        <h2 class="fade-in stagger-delay-1">Values We Step By</h2>
+      </div>
+
+      <div class="values-grid">
+        <div class="value-card fade-in stagger-delay-1">
+          <div class="value-icon"><i data-lucide="shield-check" style="color: var(--color-gold); width: 32px; height: 32px;"></i></div>
+          <h4>Absolute Authenticity</h4>
+          <p>We reject shortcuts and imitation materials. We use traditional Goodyear welts, Blake stitches, and genuine, vegetable-tanned leather.</p>
+        </div>
+
+        <div class="value-card fade-in stagger-delay-2">
+          <div class="value-icon"><i data-lucide="leaf" style="color: var(--color-gold); width: 32px; height: 32px;"></i></div>
+          <h4>Responsible Luxury</h4>
+          <p>Our tanneries adhere to strict environmental standards, ensuring low-water use, non-toxic dyes, and fully traceable raw materials.</p>
+        </div>
+
+        <div class="value-card fade-in stagger-delay-3">
+          <div class="value-icon"><i data-lucide="heart" style="color: var(--color-gold); width: 32px; height: 32px;"></i></div>
+          <h4>Client Devotion</h4>
+          <p>A Soléa shoe is a lifetime companion. We offer complimentary sizing tailoring and lifetime leather rejuvenation services to our inner circle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA section -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-section fade-in">
+        <h2>Experience the Comfort Yourself</h2>
+        <p>Browse our digital gallery of hand-crafted footwear or book a private fitting consultation at our closest boutique.</p>
+        <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap;">
+          <a href="collection.html" class="btn btn-primary">Browse Shoes</a>
+          <a href="contact.html" class="btn btn-outline">Book Fitting Session</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="padding: 0;">SOLÉA<span>.</span></a>
+          <p>Creating luxury Italian footwear that bridges classic heritage and contemporary elegance since 2012.</p>
+        </div>
+        
+        <div class="footer-links">
+          <h4 class="footer-heading">Boutique</h4>
+          <ul>
+            <li><a href="collection.html">All Footwear</a></li>
+            <li><a href="collection.html?filter=men">Men's Collection</a></li>
+            <li><a href="collection.html?filter=women">Women's Collection</a></li>
+            <li><a href="collection.html?filter=exclusives">Exclusives</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 class="footer-heading">Company</h4>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html#heritage">The Craft</a></li>
+            <li><a href="location.html">Locations</a></li>
+            <li><a href="contact.html">Private Fittings</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 class="footer-heading">Customer Care</h4>
+          <ul>
+            <li><a href="contact.html">Get in Touch</a></li>
+            <li><a href="contact.html#shipping">Shipping & Returns</a></li>
+            <li><a href="contact.html#care">Leather Care Guide</a></li>
+            <li><a href="contact.html#faq">FAQs</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 SOLÉA S.p.A. All rights reserved. Designed for timeless beauty.</div>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram" style="width: 16px; height: 16px;"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook" style="width: 16px; height: 16px;"></i></a>
+          <a href="#" aria-label="Pinterest"><i data-lucide="twitter" style="width: 16px; height: 16px;"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lucide Icons Library -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Main Script -->
+  <script src="main.js"></script>
+</body>
+</html>

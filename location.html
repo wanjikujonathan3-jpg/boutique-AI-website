@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Boutiques — SOLÉA | Find Our Flagship Locations</title>
+  <meta name="description" content="Visit a SOLÉA luxury shoe boutique near you. Experience the brand, explore custom fittings, and browse our physical catalog in Milan and New York.">
+  <meta name="keywords" content="shoe boutique locations, luxury shoemaker Milan, designer shoes NYC, flagship shoe store">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/hero-shoe.png">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Particle Background -->
+  <div class="particle-bg" id="particle-bg"></div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <i class="toast-icon" data-lucide="check-circle-2"></i>
+    <span class="toast-text">Success! Callback requested.</span>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">SOLÉA<span>.</span></a>
+      
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="collection.html" class="nav-link">Collection</a>
+        <a href="about.html" class="nav-link">Our Story</a>
+        <a href="location.html" class="nav-link active">Boutiques</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <a href="collection.html" class="btn-icon" aria-label="Shopping Bag" style="position: relative;">
+          <i data-lucide="shopping-bag" style="width: 18px; height: 18px;"></i>
+          <span id="cart-badge" style="position: absolute; top: -5px; right: -5px; background: var(--color-gold); color: var(--color-bg-primary); font-size: 0.65rem; font-weight: 700; width: 18px; height: 18px; display: none; align-items: center; justify-content: center; border-radius: 50%;">0</span>
+        </a>
+        
+        <div class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">/</span>
+        <span>Boutiques</span>
+      </div>
+      <h1 class="fade-in-left visible">Our Boutiques</h1>
+      <p class="fade-in-left visible stagger-delay-1">Step into our physical sanctuaries of style. Experience personalized concierge styling, leather care assistance, and bespoke shoe customizations.</p>
+    </div>
+  </header>
+
+  <!-- Locations Section -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      
+      <div class="location-hero">
+        <!-- Store Cards -->
+        <div class="fade-in-left visible">
+          <span class="section-label">Find Us</span>
+          <h2 style="margin-bottom: var(--space-2xl);">Flagship Showrooms</h2>
+          
+          <!-- Store 1 -->
+          <div class="store-card" style="cursor: pointer;" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2798.2435422896595!2d9.189578115456637!3d45.46467387910086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786c6b2d2f23cf9%3A0xc3bbf4e48b871c89!2sDuomo%20di%20Milano!5e0!3m2!1sen!2sit!4v1617945037303!5m2!1sen!2sit">
+            <span class="store-badge">Milano Flagship</span>
+            <h3>Atelier Milano</h3>
+            <div class="store-details">
+              <div class="store-detail">
+                <span class="icon"><i data-lucide="map-pin" style="width: 16px; height: 16px;"></i></span>
+                <span>Via Monte Napoleone, 12, 20121 Milano, Italy</span>
+              </div>
+              <div class="store-detail">
+                <span class="icon"><i data-lucide="phone" style="width: 16px; height: 16px;"></i></span>
+                <span>+39 02 8876 5432</span>
+              </div>
+              <div class="store-detail">
+                <span class="icon"><i data-lucide="clock" style="width: 16px; height: 16px;"></i></span>
+                <span>Mon – Sat: 10:00 – 19:30 | Sun: Closed</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Store 2 -->
+          <div class="store-card" style="cursor: pointer;" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.4278486950215!2d-73.97120718459381!3d40.75138127932791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25900ea555555%3A0x1d35a397732a3250!2sChrysler%20Building!5e0!3m2!1sen!2sus!4v1617945094254!5m2!1sen!2sus">
+            <span class="store-badge">New York Boutique</span>
+            <h3>Atelier Manhattan</h3>
+            <div class="store-details">
+              <div class="store-detail">
+                <span class="icon"><i data-lucide="map-pin" style="width: 16px; height: 16px;"></i></span>
+                <span>712 5th Ave, New York, NY 10019, United States</span>
+              </div>
+              <div class="store-detail">
+                <span class="icon"><i data-lucide="phone" style="width: 16px; height: 16px;"></i></span>
+                <span>+1 212-555-0199</span>
+              </div>
+              <div class="store-detail">
+                <span class="icon"><i data-lucide="clock" style="width: 16px; height: 16px;"></i></span>
+                <span>Mon – Sat: 10:00 – 19:00 | Sun: 12:00 – 17:00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Map Container -->
+        <div class="map-container fade-in-right visible stagger-delay-1" id="map-wrap">
+          <iframe id="store-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2798.2435422896595!2d9.189578115456637!3d45.46467387910086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786c6b2d2f23cf9%3A0xc3bbf4e48b871c89!2sDuomo%20di%20Milano!5e0!3m2!1sen!2sit!4v1617945037303!5m2!1sen!2sit" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="padding: 0;">SOLÉA<span>.</span></a>
+          <p>Creating luxury Italian footwear that bridges classic heritage and contemporary elegance since 2012.</p>
+        </div>
+        
+        <div class="footer-links">
+          <h4 class="footer-heading">Boutique</h4>
+          <ul>
+            <li><a href="collection.html">All Footwear</a></li>
+            <li><a href="collection.html?filter=men">Men's Collection</a></li>
+            <li><a href="collection.html?filter=women">Women's Collection</a></li>
+            <li><a href="collection.html?filter=exclusives">Exclusives</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 class="footer-heading">Company</h4>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html#heritage">The Craft</a></li>
+            <li><a href="location.html">Locations</a></li>
+            <li><a href="contact.html">Private Fittings</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 class="footer-heading">Customer Care</h4>
+          <ul>
+            <li><a href="contact.html">Get in Touch</a></li>
+            <li><a href="contact.html#shipping">Shipping & Returns</a></li>
+            <li><a href="contact.html#care">Leather Care Guide</a></li>
+            <li><a href="contact.html#faq">FAQs</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 SOLÉA S.p.A. All rights reserved. Designed for timeless beauty.</div>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram" style="width: 16px; height: 16px;"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook" style="width: 16px; height: 16px;"></i></a>
+          <a href="#" aria-label="Pinterest"><i data-lucide="twitter" style="width: 16px; height: 16px;"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lucide Icons Library -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Main Script -->
+  <script src="main.js"></script>
+</body>
+</html>
