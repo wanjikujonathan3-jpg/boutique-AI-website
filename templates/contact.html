@@ -1,0 +1,129 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Contact Us — SOLÉA | Private Sizing & Concierge{% endblock %}
+{% block description %}Get in touch with the team at SOLÉA. Request customer support, inquire about leather care, or book a private fitting in our showroom.{% endblock %}
+
+{% block content %}
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="{% url 'index' %}">Home</a>
+        <span class="sep">/</span>
+        <span>Contact</span>
+      </div>
+      <h1 class="fade-in-left visible">At Your Service</h1>
+      <p class="fade-in-left visible stagger-delay-1">Whether you need sizing advice, leather maintenance help, or details about custom builds, our dedicated team is here to assist you.</p>
+    </div>
+  </header>
+
+  <!-- Contact Grid -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      
+      <div class="contact-grid">
+        <!-- Contact Information Cards -->
+        <div class="fade-in-left visible">
+          <span class="section-label">Get in Touch</span>
+          <h2 style="margin-bottom: var(--space-2xl);">Reach Our Concierge</h2>
+          
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i data-lucide="mail" style="color: var(--color-gold);"></i></div>
+            <div>
+              <h4>General Inquiries</h4>
+              <p>concierge@solea-boutique.com</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i data-lucide="sliders" style="color: var(--color-gold);"></i></div>
+            <div>
+              <h4>Private Fitting & Custom Orders</h4>
+              <p>privatefittings@solea-boutique.com</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i data-lucide="phone-call" style="color: var(--color-gold);"></i></div>
+            <div>
+              <h4>VIP Telephone Styling</h4>
+              <p>+1 (800) 555-SOLEA (Mon-Fri 9am-6pm EST)</p>
+            </div>
+          </div>
+          
+          <div style="margin-top: var(--space-3xl); padding: var(--space-xl); border: 1px dashed var(--color-border); border-radius: var(--radius-lg);">
+            <h4 style="font-family: var(--font-display); font-size: 1.25rem; color: var(--color-gold); margin-bottom: var(--space-sm);">Private Fitting Note</h4>
+            <p style="font-size: 0.9rem; color: var(--color-text-secondary);">Fittings are by appointment only. Please specify your preferred atelier (Milano or Manhattan) and two desired dates in your message. We will reply within 4 hours to confirm.</p>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="fade-in-right visible stagger-delay-1">
+          <span class="section-label">Send Message</span>
+          <h2 style="margin-bottom: var(--space-2xl);">Inquiry Form</h2>
+          
+          <form class="contact-form" id="contact-form" action="#" method="POST">
+            {% csrf_token %}
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name" placeholder="E.g., Alexander Hayes" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" placeholder="E.g., alex@domain.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">Inquiry Subject</label>
+              <select id="contact-subject" required>
+                <option value="" disabled selected>Select an option</option>
+                <option value="fitting">Request a Private Fitting</option>
+                <option value="support">Order Status Support</option>
+                <option value="custom">Bespoke / Custom Leather Options</option>
+                <option value="feedback">Corporate / General Feedback</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" placeholder="Please write details about your request, shoe model interests, sizing, or date preferences..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="margin-top: var(--space-md);">Send Inquiry <i data-lucide="send" style="width: 14px; height: 14px;"></i></button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ Section (Additional value to enrich page visual weight) -->
+  <section class="section" style="background: rgba(197, 168, 117, 0.02); border-top: 1px solid var(--color-border-subtle);">
+    <div class="container" id="faq">
+      <div style="text-align: center; margin-bottom: var(--space-3xl);">
+        <span class="section-label fade-in" style="justify-content: center;">Frequent Questions</span>
+        <h2 class="fade-in stagger-delay-1">Concierge FAQ</h2>
+      </div>
+
+      <div class="values-grid">
+        <div class="value-card fade-in stagger-delay-1" style="text-align: left; background: var(--color-bg-card);">
+          <h4 style="margin-bottom: var(--space-sm); color: var(--color-gold);">How does shipping work?</h4>
+          <p style="font-size: 0.85rem; color: var(--color-text-secondary);">We offer complimentary worldwide shipping via DHL Express. Deliveries within Europe take 2-4 days; North America takes 3-5 days. Every shipment is fully insured.</p>
+        </div>
+
+        <div class="value-card fade-in stagger-delay-2" style="text-align: left; background: var(--color-bg-card);">
+          <h4 style="margin-bottom: var(--space-sm); color: var(--color-gold);">Can I exchange sizes?</h4>
+          <p style="font-size: 0.85rem; color: var(--color-text-secondary);">Yes, we provide pre-paid return shipping labels. You can exchange sizes within 30 days of receipt, provided the shoes are unworn and have original packaging.</p>
+        </div>
+
+        <div class="value-card fade-in stagger-delay-3" style="text-align: left; background: var(--color-bg-card);">
+          <h4 style="margin-bottom: var(--space-sm); color: var(--color-gold);">Do you make bespoke items?</h4>
+          <p style="font-size: 0.85rem; color: var(--color-text-secondary);">Yes, our bespoke program allows customized leather finishes, stitching thread adjustments, and personalized gold stamp engraving inside the heel padding.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}

@@ -232,6 +232,7 @@ p {
   transition: var(--transition-base);
   display: flex;
   align-items: center;
+  background: linear-gradient(to bottom, rgba(10, 10, 10, 0.72), rgba(10, 10, 10, 0));
 }
 
 .navbar.scrolled {
@@ -398,6 +399,7 @@ p {
   align-items: center;
   position: relative;
   overflow: hidden;
+  border-bottom: 1px solid var(--color-border-subtle);
 }
 
 .hero-bg {
@@ -466,6 +468,7 @@ p {
   font-size: 1.1rem;
   margin-bottom: var(--space-2xl);
   line-height: 1.8;
+  color: #d4cabc;
 }
 
 .hero-cta {
@@ -569,7 +572,7 @@ p {
 .card {
   background: var(--color-bg-card);
   border: 1px solid var(--color-border-subtle);
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-md);
   overflow: hidden;
   transition: var(--transition-base);
   position: relative;
@@ -593,6 +596,9 @@ p {
   aspect-ratio: 3 / 4;
   overflow: hidden;
   position: relative;
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.04), rgba(197, 168, 117, 0.06)),
+    var(--color-bg-secondary);
 }
 
 .card-image img {
@@ -608,6 +614,10 @@ p {
 
 .card-body {
   padding: var(--space-xl);
+  min-height: 146px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .card-tag {
@@ -946,6 +956,10 @@ p {
   padding-bottom: var(--space-4xl);
   position: relative;
   overflow: hidden;
+  background:
+    linear-gradient(135deg, rgba(197, 168, 117, 0.08), rgba(10, 10, 10, 0) 42%),
+    linear-gradient(to bottom, var(--color-bg-secondary), var(--color-bg-primary));
+  border-bottom: 1px solid var(--color-border-subtle);
 }
 
 .page-header::before {
@@ -1336,9 +1350,12 @@ p {
 }
 
 .product-gallery {
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-md);
   overflow: hidden;
   border: 1px solid var(--color-border-subtle);
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.05), rgba(197, 168, 117, 0.07)),
+    var(--color-bg-secondary);
 }
 
 .product-gallery img {
@@ -1572,6 +1589,21 @@ p {
 
   .hero-cta {
     flex-direction: column;
+  }
+
+  .hero {
+    min-height: 92vh;
+    padding-top: var(--nav-height);
+  }
+
+  .hero-scroll-indicator {
+    display: none;
+  }
+
+  .btn {
+    width: 100%;
+    padding-left: var(--space-lg);
+    padding-right: var(--space-lg);
   }
 
   .about-stats {

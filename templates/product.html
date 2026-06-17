@@ -1,0 +1,74 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Product Details — SOLÉA | Luxury Artisanal Footwear{% endblock %}
+{% block description %}Discover detailed specifications, materials, and size selections for our luxury Italian shoe models. Step into gold-standard comfort with SOLÉA.{% endblock %}
+
+{% block content %}
+  <!-- Page Header -->
+  <header class="page-header" style="padding-bottom: var(--space-xl);">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="{% url 'index' %}">Home</a>
+        <span class="sep">/</span>
+        <a href="{% url 'collection' %}">Collection</a>
+        <span class="sep">/</span>
+        <span id="breadcrumb-product-name">Product Detail</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Product Detail Section -->
+  <main class="section" style="padding-top: 0;">
+    <div class="container">
+      
+      <div class="product-detail-grid" id="product-detail-container">
+        <!-- Dynamic loading of product detail via Javascript -->
+        <div class="product-gallery fade-in-left visible">
+          <img src="{% static 'images/collection-shoes.png' %}" alt="Product Image" id="detail-image">
+        </div>
+        
+        <div class="product-info fade-in-right visible" id="detail-info">
+          <div class="card-tag" id="detail-tag">Bestseller</div>
+          <h1 id="detail-title">The Aurelia Derby</h1>
+          <div class="product-rating" id="detail-rating">★★★★★ <span style="font-size: 0.8rem; color: var(--color-text-muted); font-weight: 300;">(42 client reviews)</span></div>
+          <div class="product-price-large" id="detail-price">$490.00</div>
+          
+          <p style="margin-bottom: var(--space-xl); font-size: 1rem;" id="detail-desc">
+            A masterclass in modern tailoring. The Aurelia Derby features a polished hand-burnished tan leather upper with classic brogue detailing, stitched using gold-waxed thread for an elegant contrast. Finished with an ultra-comfortable leather-lined cork footbed that shapes to your foot.
+          </p>
+
+          <div style="margin-bottom: var(--space-lg);">
+            <h4 style="font-family: var(--font-body); font-weight: 500; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-text-secondary); margin-bottom: var(--space-sm);">Select Size (EU)</h4>
+            <div class="size-grid" id="size-grid">
+              <button class="size-btn">39</button>
+              <button class="size-btn">40</button>
+              <button class="size-btn active">41</button>
+              <button class="size-btn">42</button>
+              <button class="size-btn">43</button>
+              <button class="size-btn">44</button>
+              <button class="size-btn">45</button>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: var(--space-md); margin-top: var(--space-2xl); flex-wrap: wrap;">
+            <button class="btn btn-primary" id="add-to-cart-btn" style="flex: 1; min-width: 200px;">
+              Add To Bag <i data-lucide="shopping-bag" style="width: 16px; height: 16px;"></i>
+            </button>
+            <a href="{% url 'contact' %}?subject=Private Fitting" class="btn btn-outline" style="flex: 1; min-width: 200px; text-align: center;">
+              Book Private Fitting
+            </a>
+          </div>
+
+          <div style="margin-top: var(--space-3xl); border-top: 1px solid var(--color-border-subtle); padding-top: var(--space-xl); display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-md); font-size: 0.85rem; color: var(--color-text-muted);">
+            <div><i data-lucide="truck" style="width: 14px; height: 14px; color: var(--color-gold); vertical-align: middle; margin-right: var(--space-xs);"></i> Complimentary worldwide delivery</div>
+            <div><i data-lucide="rotate-ccw" style="width: 14px; height: 14px; color: var(--color-gold); vertical-align: middle; margin-right: var(--space-xs);"></i> 30-day premium return policy</div>
+            <div><i data-lucide="shield-check" style="width: 14px; height: 14px; color: var(--color-gold); vertical-align: middle; margin-right: var(--space-xs);"></i> Authenticity guaranteed</div>
+            <div><i data-lucide="package" style="width: 14px; height: 14px; color: var(--color-gold); vertical-align: middle; margin-right: var(--space-xs);"></i> Premium gift box packaging</div>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </main>
+{% endblock %}

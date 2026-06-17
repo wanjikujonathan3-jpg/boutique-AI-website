@@ -108,14 +108,14 @@ document.addEventListener("DOMContentLoaded", () => {
   initScrollAnimations();
 
   // 4. Page-specific logic routing
-  const pathname = window.location.pathname;
-  if (pathname.includes("collection.html")) {
+  const pathname = window.location.pathname.replace(/\/+$/, "");
+  if (pathname.endsWith("/collection") || pathname.includes("collection.html")) {
     initCollectionPage();
-  } else if (pathname.includes("product.html")) {
+  } else if (pathname.endsWith("/product") || pathname.includes("product.html")) {
     initProductDetailPage();
-  } else if (pathname.includes("location.html")) {
+  } else if (pathname.endsWith("/location") || pathname.includes("location.html")) {
     initBoutiquePage();
-  } else if (pathname.includes("contact.html")) {
+  } else if (pathname.endsWith("/contact") || pathname.includes("contact.html")) {
     initContactPage();
   }
 
@@ -158,18 +158,7 @@ function initNavigation() {
     });
   }
 
-  // Auto active state navigation highlight
-  const currentPathName = window.location.pathname.split("/").pop();
-  const allNavLinks = document.querySelectorAll(".nav-link");
-  
-  allNavLinks.forEach(link => {
-    const linkPath = link.getAttribute("href");
-    if (linkPath === currentPathName || (currentPathName === "" && linkPath === "index.html")) {
-      link.classList.add("active");
-    } else {
-      link.classList.remove("active");
-    }
-  });
+  // Django templates already mark the active page on the server.
 }
 
 /* ── Particle Background Creator ── */
@@ -310,9 +299,9 @@ function initCollectionPage() {
 
       card.innerHTML = `
         <div class="card-image">
-          <img src="${p.image}" alt="${p.name}" style="${filterStyle}">
+          <img src="${getStaticUrl(p.image)}" alt="${p.name}" style="${filterStyle}">
           <div class="card-overlay">
-            <a href="product.html?id=${p.id}" class="btn btn-outline" style="border-color: var(--color-white); color: var(--color-white);">Quick View</a>
+            <a href="${getPageUrl("product")}?id=${p.id}" class="btn btn-outline" style="border-color: var(--color-white); color: var(--color-white);">Quick View</a>
           </div>
         </div>
         <div class="card-body">
@@ -360,7 +349,7 @@ function initProductDetailPage() {
   const detailRating = document.getElementById("detail-rating");
 
   if (detailImg) {
-    detailImg.src = product.image;
+    detailImg.src = getStaticUrl(product.image);
     detailImg.alt = product.name;
     if (product.hue !== 0) {
       detailImg.style.filter = `hue-rotate(${product.hue}deg)`;
@@ -549,4 +538,13 @@ function showToast(message) {
   setTimeout(() => {
     toast.classList.remove("show");
   }, 4000);
+}
+
+function getStaticUrl(path) {
+  const base = window.SOLEA_STATIC_URL || "/static/";
+  return `${base}${path}`.replace(/([^:]\/)\/+/g, "$1");
+}
+
+function getPageUrl(name) {
+  return (window.SOLEA_URLS && window.SOLEA_URLS[name]) || `/${name}/`;
 }

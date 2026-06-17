@@ -1,0 +1,130 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>{% block title %}SOLÉA — Premium Shoe Boutique | Artisanal Luxury Footwear{% endblock %}</title>
+  <meta name="description" content="{% block description %}Discover SOLÉA, a luxury footwear boutique featuring hand-crafted, premium shoes made in Italy. Step into elegance with our exclusive, gold-standard leather collections.{% endblock %}">
+  <meta name="keywords" content="luxury shoes, premium boutique, handmade shoes, Italian leather, designer footwear, bespoke shoes">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="{% static 'images/hero-shoe.png' %}">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  {% block extra_css %}{% endblock %}
+</head>
+<body>
+
+  <!-- Particle Background -->
+  <div class="particle-bg" id="particle-bg"></div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <i class="toast-icon" data-lucide="check-circle-2"></i>
+    <span class="toast-text">Success! Welcome to SOLÉA.</span>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="{% url 'index' %}" class="nav-logo" id="nav-logo">SOLÉA<span>.</span></a>
+      
+      {% with request.resolver_match.url_name as url_name %}
+      <div class="nav-links" id="nav-links">
+        <a href="{% url 'index' %}" class="nav-link {% if url_name == 'index' %}active{% endif %}">Home</a>
+        <a href="{% url 'collection' %}" class="nav-link {% if url_name == 'collection' %}active{% endif %}">Collection</a>
+        <a href="{% url 'about' %}" class="nav-link {% if url_name == 'about' %}active{% endif %}">Our Story</a>
+        <a href="{% url 'location' %}" class="nav-link {% if url_name == 'location' %}active{% endif %}">Boutiques</a>
+        <a href="{% url 'contact' %}" class="nav-link {% if url_name == 'contact' %}active{% endif %}">Contact</a>
+      </div>
+      {% endwith %}
+
+      <div style="display: flex; align-items: center; gap: 15px;">
+        <a href="{% url 'collection' %}" class="btn-icon" aria-label="Shopping Bag" style="position: relative;">
+          <i data-lucide="shopping-bag" style="width: 18px; height: 18px;"></i>
+          <span id="cart-badge" style="position: absolute; top: -5px; right: -5px; background: var(--color-gold); color: var(--color-bg-primary); font-size: 0.65rem; font-weight: 700; width: 18px; height: 18px; display: none; align-items: center; justify-content: center; border-radius: 50%;">0</span>
+        </a>
+        
+        <div class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  {% block content %}
+  {% endblock %}
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="{% url 'index' %}" class="nav-logo" style="padding: 0;">SOLÉA<span>.</span></a>
+          <p>Creating luxury Italian footwear that bridges classic heritage and contemporary elegance since 2012.</p>
+        </div>
+        
+        <div class="footer-links">
+          <h4 class="footer-heading">Boutique</h4>
+          <ul>
+            <li><a href="{% url 'collection' %}">All Footwear</a></li>
+            <li><a href="{% url 'collection' %}?filter=men">Men's Collection</a></li>
+            <li><a href="{% url 'collection' %}?filter=women">Women's Collection</a></li>
+            <li><a href="{% url 'collection' %}?filter=exclusives">Exclusives</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 class="footer-heading">Company</h4>
+          <ul>
+            <li><a href="{% url 'about' %}">Our Story</a></li>
+            <li><a href="{% url 'about' %}#heritage">The Craft</a></li>
+            <li><a href="{% url 'location' %}">Locations</a></li>
+            <li><a href="{% url 'contact' %}">Private Fittings</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4 class="footer-heading">Customer Care</h4>
+          <ul>
+            <li><a href="{% url 'contact' %}">Get in Touch</a></li>
+            <li><a href="{% url 'contact' %}#shipping">Shipping & Returns</a></li>
+            <li><a href="{% url 'contact' %}#care">Leather Care Guide</a></li>
+            <li><a href="{% url 'contact' %}#faq">FAQs</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 SOLÉA S.p.A. All rights reserved. Designed for timeless beauty.</div>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram" style="width: 16px; height: 16px;"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook" style="width: 16px; height: 16px;"></i></a>
+          <a href="#" aria-label="Pinterest"><i data-lucide="twitter" style="width: 16px; height: 16px;"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lucide Icons Library -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Main Script -->
+  <script>
+    window.SOLEA_STATIC_URL = "{% static '' %}";
+    window.SOLEA_URLS = {
+      collection: "{% url 'collection' %}",
+      product: "{% url 'product' %}",
+      location: "{% url 'location' %}",
+      contact: "{% url 'contact' %}"
+    };
+  </script>
+  <script src="{% static 'js/main.js' %}"></script>
+  {% block extra_js %}{% endblock %}
+</body>
+</html>

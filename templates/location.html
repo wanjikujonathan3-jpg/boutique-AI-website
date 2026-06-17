@@ -1,0 +1,80 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Boutiques — SOLÉA | Find Our Flagship Locations{% endblock %}
+{% block description %}Visit a SOLÉA luxury shoe boutique near you. Experience the brand, explore custom fittings, and browse our physical catalog in Milan and New York.{% endblock %}
+
+{% block content %}
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="{% url 'index' %}">Home</a>
+        <span class="sep">/</span>
+        <span>Boutiques</span>
+      </div>
+      <h1 class="fade-in-left visible">Our Boutiques</h1>
+      <p class="fade-in-left visible stagger-delay-1">Step into our physical sanctuaries of style. Experience personalized concierge styling, leather care assistance, and bespoke shoe customizations.</p>
+    </div>
+  </header>
+
+  <!-- Locations Section -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      
+      <div class="location-hero">
+        <!-- Store Cards -->
+        <div class="fade-in-left visible">
+          <span class="section-label">Find Us</span>
+          <h2 style="margin-bottom: var(--space-2xl);">Flagship Showrooms</h2>
+          
+          <!-- Store 1 -->
+          <div class="store-card" style="cursor: pointer;" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2798.2435422896595!2d9.189578115456637!3d45.46467387910086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786c6b2d2f23cf9%3A0xc3bbf4e48b871c89!2sDuomo%20di%20Milano!5e0!3m2!1sen!2sit!4v1617945037303!5m2!1sen!2sit">
+            <span class="store-badge">Milano Flagship</span>
+            <h3>Atelier Milano</h3>
+            <div class="store-details">
+              <div class="store-detail">
+                <span class="icon"><i data-lucide="map-pin" style="width: 16px; height: 16px;"></i></span>
+                <span>Via Monte Napoleone, 12, 20121 Milano, Italy</span>
+              </div>
+              <div class="store-detail">
+                <span class="icon"><i data-lucide="phone" style="width: 16px; height: 16px;"></i></span>
+                <span>+39 02 8876 5432</span>
+              </div>
+              <div class="store-detail">
+                <span class="icon"><i data-lucide="clock" style="width: 16px; height: 16px;"></i></span>
+                <span>Mon – Sat: 10:00 – 19:30 | Sun: Closed</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Store 2 -->
+          <div class="store-card" style="cursor: pointer;" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.4278486950215!2d-73.97120718459381!3d40.75138127932791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25900ea555555%3A0x1d35a397732a3250!2sChrysler%20Building!5e0!3m2!1sen!2sus!4v1617945094254!5m2!1sen!2sus">
+            <span class="store-badge">New York Boutique</span>
+            <h3>Atelier Manhattan</h3>
+            <div class="store-details">
+              <div class="store-detail">
+                <span class="icon"><i data-lucide="map-pin" style="width: 16px; height: 16px;"></i></span>
+                <span>712 5th Ave, New York, NY 10019, United States</span>
+              </div>
+              <div class="store-detail">
+                <span class="icon"><i data-lucide="phone" style="width: 16px; height: 16px;"></i></span>
+                <span>+1 212-555-0199</span>
+              </div>
+              <div class="store-detail">
+                <span class="icon"><i data-lucide="clock" style="width: 16px; height: 16px;"></i></span>
+                <span>Mon – Sat: 10:00 – 19:00 | Sun: 12:00 – 17:00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Map Container -->
+        <div class="map-container fade-in-right visible stagger-delay-1" id="map-wrap">
+          <iframe id="store-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2798.2435422896595!2d9.189578115456637!3d45.46467387910086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786c6b2d2f23cf9%3A0xc3bbf4e48b871c89!2sDuomo%20di%20Milano!5e0!3m2!1sen!2sit!4v1617945037303!5m2!1sen!2sit" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+{% endblock %}

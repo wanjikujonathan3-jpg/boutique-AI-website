@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}The Collection — SOLÉA | Luxury Artisanal Footwear{% endblock %}
+{% block description %}Browse the curated SOLÉA footwear collection. Luxury Italian leather derbies, loafers, sneakers, boots, and heels, hand-crafted to absolute perfection.{% endblock %}
+
+{% block content %}
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="{% url 'index' %}">Home</a>
+        <span class="sep">/</span>
+        <span>Collection</span>
+      </div>
+      <h1 class="fade-in-left visible">The Full Collection</h1>
+      <p class="fade-in-left visible stagger-delay-1">Explore our complete range of premium Italian footwear, ranging from timeless classics to modern statements, meticulously hand-crafted for ultimate comfort.</p>
+    </div>
+  </header>
+
+  <!-- Collection Grid & Filters -->
+  <main class="section" style="padding-top: 0;">
+    <div class="container">
+      
+      <!-- Filters and Sort -->
+      <div class="product-filters fade-in">
+        <button class="filter-btn active" data-filter="all">All Styles</button>
+        <button class="filter-btn" data-filter="men">Men's</button>
+        <button class="filter-btn" data-filter="women">Women's</button>
+        <button class="filter-btn" data-filter="exclusive">Exclusives</button>
+      </div>
+
+      <div class="product-sort fade-in">
+        <div class="product-count" id="product-count">Showing 7 items</div>
+        <select class="sort-select" id="sort-select">
+          <option value="featured">Sort by: Featured</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="name">Name: A to Z</option>
+        </select>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="product-grid" id="collection-grid">
+        <!-- Products will be generated and filtered here dynamically by JS for smooth performance -->
+      </div>
+      
+    </div>
+  </main>
+{% endblock %}

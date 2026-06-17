@@ -1,0 +1,97 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Our Story — SOLÉA | Luxury Italian Craftsmanship{% endblock %}
+{% block description %}Discover the history, heritage, and values of SOLÉA. Learn about our commitment to traditional hand-crafted Italian shoemaking and sustainable luxury.{% endblock %}
+
+{% block content %}
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="{% url 'index' %}">Home</a>
+        <span class="sep">/</span>
+        <span>Our Story</span>
+      </div>
+      <h1 class="fade-in-left visible">The Heritage of Soléa</h1>
+      <p class="fade-in-left visible stagger-delay-1">A decade-long journey dedicated to preserving the ancient art of Italian shoemaking, while writing a new chapter in contemporary luxury.</p>
+    </div>
+  </header>
+
+  <!-- About Story Section -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="about-story">
+        <div class="fade-in-left visible">
+          <span class="section-label">Our Journey</span>
+          <h2 style="margin-bottom: var(--space-lg);">Born in Florence, Perfected for You</h2>
+          <p style="margin-bottom: var(--space-md);">Founded in 2012 by master artisan Francesco Soléa, our boutique began as a small, private workshop tucked away in the historic streets of Florence, Italy. Francesco believed that footwear should not just be worn, but experienced—constructed as functional art that honors the natural anatomy of the foot.</p>
+          <p style="margin-bottom: var(--space-md);">Today, Soléa maintains that same uncompromising dedication. We work exclusively with a select group of family-run tanneries and multi-generational cobblers who hand-cut, hand-sew, and hand-burnish each design, creating shoes that carry their own history and soul.</p>
+          
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Italian Made</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">14k+</div>
+              <div class="stat-label">Clients Served</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">48hrs</div>
+              <div class="stat-label">Per Pair Build</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="about-image fade-in-right visible stagger-delay-1">
+          <img src="{% static 'images/store-interior.png' %}" alt="Soléa Workshop and Boutique Interior">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values Section -->
+  <section class="section" style="background: rgba(197, 168, 117, 0.02); border-top: 1px solid var(--color-border-subtle); border-bottom: 1px solid var(--color-border-subtle);">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: var(--space-3xl);">
+        <span class="section-label fade-in" style="justify-content: center;">Our Philosophy</span>
+        <h2 class="fade-in stagger-delay-1">Values We Step By</h2>
+      </div>
+
+      <div class="values-grid">
+        <div class="value-card fade-in stagger-delay-1">
+          <div class="value-icon"><i data-lucide="shield-check" style="color: var(--color-gold); width: 32px; height: 32px;"></i></div>
+          <h4>Absolute Authenticity</h4>
+          <p>We reject shortcuts and imitation materials. We use traditional Goodyear welts, Blake stitches, and genuine, vegetable-tanned leather.</p>
+        </div>
+
+        <div class="value-card fade-in stagger-delay-2">
+          <div class="value-icon"><i data-lucide="leaf" style="color: var(--color-gold); width: 32px; height: 32px;"></i></div>
+          <h4>Responsible Luxury</h4>
+          <p>Our tanneries adhere to strict environmental standards, ensuring low-water use, non-toxic dyes, and fully traceable raw materials.</p>
+        </div>
+
+        <div class="value-card fade-in stagger-delay-3">
+          <div class="value-icon"><i data-lucide="heart" style="color: var(--color-gold); width: 32px; height: 32px;"></i></div>
+          <h4>Client Devotion</h4>
+          <p>A Soléa shoe is a lifetime companion. We offer complimentary sizing tailoring and lifetime leather rejuvenation services to our inner circle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA section -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-section fade-in">
+        <h2>Experience the Comfort Yourself</h2>
+        <p>Browse our digital gallery of hand-crafted footwear or book a private fitting consultation at our closest boutique.</p>
+        <div style="display: flex; gap: var(--space-md); justify-content: center; flex-wrap: wrap;">
+          <a href="{% url 'collection' %}" class="btn btn-primary">Browse Shoes</a>
+          <a href="{% url 'contact' %}" class="btn btn-outline">Book Fitting Session</a>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}
